@@ -1,0 +1,19 @@
+.ft-footer { background: var(--as-ink); color: #cfcaca; padding-top: 70px; border-top: 6px solid var(--as-red); }
+.ft-grid > * { min-width: 0; }
+.ft-contact a, .ft-brand p { overflow-wrap: anywhere; }
+.ft-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1.6fr; gap: 40px; padding: 0 6% 50px; }
+.ft-logo { height: 62px; background: #fff; padding: 6px 10px; margin-bottom: 18px; }
+.ft-footer h4 { color: #fff; font-size: 1rem; margin-bottom: 18px; }
+.ft-footer li { margin-bottom: 10px; }
+.ft-footer a:hover { color: var(--as-red); }
+.ft-social { display: flex; gap: 10px; }
+.ft-social a { width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; background: var(--as-ink-2); color: #fff; transition: background .25s; }
+.ft-social a:hover { background: var(--as-red); color: #fff; }
+.ft-contact li { display: flex; gap: 12px; align-items: flex-start; }
+.ft-contact svg { color: var(--as-red); margin-top: 5px; flex: none; }
+.ft-bottom { border-top: 1px solid #443f40; text-align: center; padding: 20px 6%; font-size: .85rem; }
+
+@media (max-width: 1024px) { .ft-grid { grid-template-columns: 1fr 1fr; padding: 0 5% 44px; } }
+@media (max-width: 768px) { .ft-footer { padding-top: 54px; } .ft-bottom { padding-bottom: 84px; } }
+@media (max-width: 420px) { .ft-grid { grid-template-columns: 1fr; gap: 30px; padding: 0 18px 40px; } .ft-bottom { font-size: .78rem; padding: 18px; } }
+@media (max-width: 320px) { .ft-grid { padding: 0 14px 34px; } }

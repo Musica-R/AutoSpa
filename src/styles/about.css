@@ -1,0 +1,52 @@
+.ab-story { display: grid; grid-template-columns: 1fr 1.1fr; gap: 60px; align-items: center; }
+.ab-media { position: relative; }
+.ab-media img { width: 100%; height: 440px; object-fit: cover; clip-path: polygon(0 0, 100% 0, 100% 100%, 12% 100%, 0 88%); }
+.ab-badge { position: absolute; left: 18px; bottom: 22px; background: var(--as-ink); color: #fff; padding: 14px 24px; font-family: var(--as-head); font-stretch: 112%; font-weight: 700; font-size: .9rem; border-left: 5px solid var(--as-red); }
+.ab-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 22px 0 8px; }
+.ab-stat { background: var(--as-grey); border-left: 4px solid var(--as-red); padding: 14px 16px; }
+.ab-stat strong { display: block; font-family: var(--as-head); font-stretch: 118%; font-weight: 800; font-size: 1.5rem; line-height: 1.1; }
+.ab-stat span { font-size: .82rem; color: var(--as-muted); }
+.ab-story p { color: var(--as-muted); }
+.ab-list { margin-top: 20px; }
+.ab-list li { display: flex; gap: 12px; margin-bottom: 12px; font-weight: 600; }
+.ab-list svg { color: var(--as-red); margin-top: 5px; flex: none; }
+.ab-info { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.ab-card { background: var(--as-ink-2); padding: 34px 28px; border-top: 4px solid var(--as-red); }
+.ab-card > svg { color: var(--as-red); font-size: 1.8rem; margin-bottom: 14px; }
+.ab-card h3 { margin-bottom: 10px; font-size: 1.15rem; }
+.ab-card p { color: #cfcaca; margin: 0; }
+.ab-hours li { display: flex; justify-content: space-between; gap: 12px; padding: 7px 0; border-bottom: 1px dashed #5a5455; font-size: .92rem; color: #dcd7d7; }
+
+@media (max-width: 1024px) { .ab-story { gap: 40px; } .ab-media img { height: 360px; } .ab-info { grid-template-columns: 1fr 1fr; } .ab-hours { grid-column: 1 / -1; } }
+@media (max-width: 768px) { .ab-story { grid-template-columns: 1fr; } .ab-media img { height: 320px; } }
+@media (max-width: 420px) { .ab-info { grid-template-columns: 1fr; } .ab-media img { height: 250px; } .ab-card { padding: 26px 20px; } }
+@media (max-width: 320px) { .ab-hours li { font-size: .84rem; } }
+
+/* VALUES */
+.ab-value-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.ab-value { background: var(--as-ink-2); border-top: 4px solid var(--as-red); padding: 34px 28px; }
+.ab-value-icon { display: flex; align-items: center; justify-content: center; width: 58px; height: 58px; background: var(--as-red); color: #fff; font-size: 1.4rem; clip-path: var(--as-slant); margin-bottom: 20px; }
+.ab-value h3 { font-size: 1.15rem; margin-bottom: 10px; }
+.ab-value p { color: #cfcaca; margin: 0; }
+
+/* OFFER */
+.ab-offer-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.ab-offer-item { display: flex; align-items: center; gap: 14px; background: var(--as-grey); border-left: 5px solid var(--as-red); padding: 20px 18px; font-family: var(--as-head); font-stretch: 108%; font-weight: 700; font-size: .95rem; }
+.ab-offer-item svg { color: var(--as-red); font-size: 1.4rem; flex: none; }
+
+/* PROCESS */
+.ab-process { background: var(--as-grey); }
+.ab-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.ab-step { background: #fff; padding: 28px 24px; border-bottom: 4px solid var(--as-red); box-shadow: 0 10px 30px rgba(35, 31, 32, .08); }
+.ab-step-no { display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; background: var(--as-red); color: #fff; font-family: var(--as-head); font-weight: 800; font-size: 1.15rem; clip-path: var(--as-slant); margin-bottom: 18px; }
+.ab-step h3 { font-size: 1.05rem; margin-bottom: 8px; }
+.ab-step p { color: var(--as-muted); font-size: .94rem; margin: 0; }
+
+/* CTA */
+.ab-cta { background: var(--as-red); color: #fff; text-align: center; padding: 80px 6%; }
+.ab-cta h2 { font-size: clamp(1.7rem, 3.8vw, 2.8rem); margin-bottom: 14px; }
+.ab-cta-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 26px; }
+
+@media (max-width: 1024px) { .ab-offer-grid, .ab-steps { grid-template-columns: repeat(2, 1fr); } .ab-value-grid { grid-template-columns: 1fr; } }
+@media (max-width: 768px) { .ab-badge { left: 12px; } }
+@media (max-width: 420px) { .ab-offer-grid, .ab-steps { grid-template-columns: 1fr; } .ab-stats { grid-template-columns: 1fr; } .ab-value { padding: 26px 20px; } .ab-cta { padding: 60px 18px; } .ab-cta-actions .as-btn { width: 100%; justify-content: center; } }

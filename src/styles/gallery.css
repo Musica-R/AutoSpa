@@ -1,0 +1,23 @@
+.gl-filters { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 40px; }
+.gl-filters button { background: var(--as-grey); border: 0; padding: 11px 30px 11px 22px; font-family: var(--as-head); font-stretch: 112%; font-weight: 700; font-size: .9rem; clip-path: var(--as-slant); transition: background .25s, color .25s; }
+.gl-filters button:hover { background: #e2dfdf; }
+.gl-filters .gl-on { background: var(--as-red); color: #fff; }
+.gl-note { text-align: center; max-width: 620px; margin: -14px auto 34px; color: var(--as-muted); animation: hm-in .5s forwards; }
+.gl-cta { background: var(--as-red); color: #fff; text-align: center; padding: 80px 6%; }
+.gl-cta h2 { font-size: clamp(1.6rem, 3.6vw, 2.6rem); margin-bottom: 14px; }
+.gl-cta-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 26px; }
+.gl-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.gl-item button { position: relative; display: block; width: 100%; height: 260px; padding: 0; border: 0; overflow: hidden; background: var(--as-ink); }
+.gl-item img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s, opacity .3s; }
+.gl-item button:hover img { transform: scale(1.1); opacity: .75; }
+.gl-item span { position: absolute; left: 0; bottom: 0; background: var(--as-red); color: #fff; padding: 6px 26px 6px 14px; font-size: .82rem; font-weight: 600; clip-path: var(--as-slant); }
+.gl-modal { position: fixed; inset: 0; z-index: 200; background: rgba(20, 17, 18, .93); display: flex; align-items: center; justify-content: center; padding: 30px; animation: hm-in .3s forwards; }
+.gl-modal img { max-height: 86vh; max-width: 100%; object-fit: contain; }
+.gl-close { position: absolute; top: 20px; right: 20px; width: 46px; height: 46px; background: var(--as-red); color: #fff; border: 0; font-size: 1.1rem; display: flex; align-items: center; justify-content: center; }
+
+@media (max-width: 1024px) { .gl-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 768px) { .gl-grid { grid-template-columns: repeat(2, 1fr); } .gl-item button { height: 210px; } }
+@media (max-width: 420px) { .gl-grid { grid-template-columns: 1fr; } .gl-item button { height: 220px; } .gl-modal { padding: 14px; } }
+@media (max-width: 320px) { .gl-filters button { padding: 9px 24px 9px 16px; font-size: .8rem; } }
+
+@media (max-width: 420px) { .gl-cta { padding: 60px 18px; } .gl-cta-actions .as-btn { width: 100%; justify-content: center; } }

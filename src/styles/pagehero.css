@@ -1,0 +1,10 @@
+.ph-hero { position: relative; background-size: cover; background-position: center; color: #fff; padding: 110px 6% 100px; overflow: hidden; }
+.ph-inner { position: relative; z-index: 1; max-width: 640px; }
+.ph-inner h1 { font-size: clamp(2.2rem, 5vw, 3.8rem); margin-bottom: 16px; }
+.ph-inner p { color: #ddd; font-size: 1.1rem; }
+.ph-slash { position: absolute; right: -6%; top: 0; bottom: 0; width: 22%; background: var(--as-red); clip-path: polygon(40% 0, 100% 0, 100% 100%, 0 100%); opacity: .92; }
+
+@media (max-width: 1024px) { .ph-hero { padding: 90px 5% 80px; } }
+@media (max-width: 768px) { .ph-hero { padding: 70px 5% 64px; } .ph-slash { width: 30%; } .ph-inner p { font-size: 1rem; } }
+@media (max-width: 420px) { .ph-hero { padding: 56px 18px 52px; } .ph-slash { width: 16%; right: -3%; } }
+@media (max-width: 320px) { .ph-hero { padding: 46px 14px 44px; } }
