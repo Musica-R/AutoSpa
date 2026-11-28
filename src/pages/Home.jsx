@@ -42,7 +42,7 @@ export default function Home() {
 
       <section className="as-section hm-about">
         <Reveal dir="left" className="hm-about-media">
-          <Img src={images.about} alt="Car being foam washed" />
+          <Img src="/assets/car.jpg" alt="Car being foam washed" />
           <div className="hm-about-badge">Teflon and ceramic coating specialists</div>
         </Reveal>
         <div className="hm-about-text">
